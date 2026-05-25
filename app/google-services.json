@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "384060746685",
+    "project_id": "camilo-calderon",
+    "storage_bucket": "camilo-calderon.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:384060746685:android:416263470a8f24eb8f80d4",
+        "android_client_info": {
+          "package_name": "com.example.shopy"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "384060746685-5cim8kikd7eecksvqe6uuqhm9hrsiqqa.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.shopy",
+            "certificate_hash": "fd0f93eac13a465aad8113472d38b01fb3b3f1b1"
+          }
+        },
+        {
+          "client_id": "384060746685-q3356hgfpfcsb2crtnmoboi5h9vg4rmu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAx1pSeTo-WKduwkjOZjiBK0xxa3Y2kssg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "384060746685-q3356hgfpfcsb2crtnmoboi5h9vg4rmu.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

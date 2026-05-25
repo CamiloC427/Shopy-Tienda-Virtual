@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/loginFragment">
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.example.shopy.ui.auth.LoginFragment"
+        android:label="Login"
+        tools:layout="@layout/fragment_login"
+        xmlns:tools="http://schemas.android.com/tools">
+        <action android:id="@+id/action_loginFragment_to_registerFragment"
+            app:destination="@id/registerFragment"/>
+        <action android:id="@+id/action_loginFragment_to_forgotPasswordFragment"
+            app:destination="@id/forgotPasswordFragment"/>
+        <action android:id="@+id/action_loginFragment_to_buyerFragment"
+            app:destination="@id/buyerFragment"/>
+        <action android:id="@+id/action_loginFragment_to_sellerFragment"
+            app:destination="@id/sellerFragment"/>
+        <action android:id="@+id/action_loginFragment_to_adminFragment"
+            app:destination="@id/adminFragment"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/registerFragment"
+        android:name="com.example.shopy.ui.auth.RegisterFragment"
+        android:label="Registro"
+        tools:layout="@layout/fragment_register"
+        xmlns:tools="http://schemas.android.com/tools">
+        <action android:id="@+id/action_registerFragment_to_buyerFragment"
+            app:destination="@id/buyerFragment"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/forgotPasswordFragment"
+        android:name="com.example.shopy.ui.auth.ForgotPasswordFragment"
+        android:label="Recuperar contraseña"/>
+
+    <fragment
+        android:id="@+id/buyerFragment"
+        android:name="com.example.shopy.ui.buyer.BuyerFragment"
+        android:label="Comprador">
+        <action android:id="@+id/action_buyerFragment_to_cartFragment"
+            app:destination="@id/cartFragment"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/cartFragment"
+        android:name="com.example.shopy.ui.CartFragment"
+        android:label="Carrito"
+        tools:layout="@layout/fragment_cart"
+        xmlns:tools="http://schemas.android.com/tools"/>
+
+    <fragment
+        android:id="@+id/sellerFragment"
+        android:name="com.example.shopy.ui.seller.SellerFragment"
+        android:label="Vendedor"/>
+
+    <fragment
+        android:id="@+id/adminFragment"
+        android:name="com.example.shopy.ui.admin.AdminFragment"
+        android:label="Administrador"/>
+
+</navigation>
